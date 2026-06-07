@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Todo List</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1>Todo List</h1>
+            <p class="subtitle">오늘 할 일을 기록하세요</p>
+        </header>
+
+        <div class="input-area">
+            <input type="text" id="input" placeholder="새로운 할 일을 입력하세요" autocomplete="off">
+            <button type="button" id="add">추가</button>
+        </div>
+
+        <p id="empty-message" class="empty-message">할 일이 없습니다. 새 항목을 추가해 보세요.</p>
+        <ul id="list" class="todo-list"></ul>
+
+        <div class="footer-actions">
+            <button type="button" id="clear-completed">완료된 항목 삭제</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
